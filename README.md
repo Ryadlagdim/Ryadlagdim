@@ -33,10 +33,6 @@ I build complete web applications, front-end to back-end: UI, APIs, business log
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Ryadlagdim&show_icons=true&theme=tokyonight&hide_border=true" alt="Ryad's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Ryadlagdim&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Ryadlagdim&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
