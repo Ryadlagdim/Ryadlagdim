@@ -1,6 +1,9 @@
 Hi, I'm Ryad Lagdim Soussi 👋
 Full-Stack Web Developer · Morocco 🇲🇦
-I build web platforms and tools, from admin management systems to interactive front-end experiences. Currently deepening my Java / OOP skills.
+I build complete web applications, front-end to back-end: UI, APIs, business logic and databases. From admin management systems to data tools, I handle the whole stack. Currently deepening my Java / OOP skills.
+🖥️ Front-end: HTML, CSS, JavaScript, TypeScript
+⚙️ Back-end: PHP, Laravel, Java
+🗄️ Databases: MySQL
 🛠️ Tech Stack
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
