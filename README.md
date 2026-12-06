@@ -79,6 +79,10 @@ Every project below is hosted and playable right now.
 ## 📊 GitHub Stats
 
 <p align="center">
+  <img src="cards/stats.svg" alt="GitHub stats" height="190"/>
+  <img src="cards/languages.svg" alt="Top languages" height="190"/>
+</p>
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Ryadlagdim&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
