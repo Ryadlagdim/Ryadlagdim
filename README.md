@@ -68,6 +68,7 @@ Every project below is hosted and playable right now.
 | Project | Live demo | What it is |
 | --- | --- | --- |
 | [CSV Data Cleaner](https://github.com/Ryadlagdim/csv-data-cleaner) | [csv-data-cleaner](https://ryadlagdim.github.io/csv-data-cleaner/) | CSV profiling and cleaning CLI in pure Python |
+| [Books Scraper](https://github.com/Ryadlagdim/books-scraper) | [books-scraper](https://ryadlagdim.github.io/books-scraper/) | Polite stdlib-only web scraper (robots.txt, delays, retries) with offline tests |
 | [Sales Data Dashboard](https://github.com/Ryadlagdim/sales-data-dashboard) | [sales-data-dashboard](https://ryadlagdim.github.io/sales-data-dashboard/) | Interactive sales dashboard (pandas + plotly) |
 | [Sales Forecasting](https://github.com/Ryadlagdim/sales-forecasting) | [sales-forecasting](https://ryadlagdim.github.io/sales-forecasting/) | Seasonal baselines vs trend + seasonality regression, with backtest |
 | [Movie Recommender](https://github.com/Ryadlagdim/movie-recommender) | [movie-recommender](https://ryadlagdim.github.io/movie-recommender/) | Item-based collaborative filtering with offline evaluation |
