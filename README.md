@@ -45,6 +45,7 @@ Every project below is hosted and playable right now.
 | [Microshop](https://github.com/Ryadlagdim/microshop) | [microshop](https://ryadlagdim.github.io/microshop/) | Node.js microservices (gateway, catalog, orders, JWT, circuit breaker) — live page shows the architecture and a recorded real run |
 | [Snake Game](https://github.com/Ryadlagdim/snake-game) | [snake-game](https://ryadlagdim.github.io/snake-game/) | Classic Snake, web port of my pygame version, with touch controls |
 | [Snake Game, Python in the browser](https://github.com/Ryadlagdim/snake-game-python-web) | [snake-game-python-web](https://ryadlagdim.github.io/snake-game-python-web/) | The real pygame code running in the browser via WebAssembly (pygbag), smooth graphics, touch controls |
+| [Tinkerbench](https://github.com/Ryadlagdim/tinkerbench) | [tinkerbench](https://ryadlagdim.github.io/tinkerbench/) | Wokwi-style Arduino Uno simulator: real ATmega328P emulation, circuit editor, code editor, serial monitor |
 | [StockLine](https://github.com/Ryadlagdim/stockline) | [stockline](https://ryadlagdim.github.io/stockline/) | Stock management: QR/barcode generation, scanning, printing, assignments |
 | [Habit Tracker](https://github.com/Ryadlagdim/habit-tracker) | [habit-tracker](https://ryadlagdim.github.io/habit-tracker/) | Hand-drawn style habit tracker (responsive, localStorage) |
 | [Pomodoro Timer](https://github.com/Ryadlagdim/pomodoro-timer) | [pomodoro-timer](https://ryadlagdim.github.io/pomodoro-timer/) | Focus timer with a tested state machine, long breaks, daily stats |
