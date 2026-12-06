@@ -25,7 +25,7 @@ I build complete web applications, front-end to back-end: UI, APIs, business log
 | --- | --- | --- |
 | [Admin Management Platform](https://github.com/Ryadlagdim/admin_management_platform) | Professional admin platform: HR, Water & Electricity, Stock with QR/barcodes, vehicle & phone fleet, orders, contracts. Full CRUD + printing. | TypeScript |
 | [CV Generator](https://github.com/Ryadlagdim/CV-generator) | Web app that generates professional CVs — [live app](https://cv-generator-nine-wine.vercel.app) | JavaScript |
-| [360 Image Viewer](https://github.com/Ryadlagdim/360-image-viewer-JS-JQUERY-HTML-CSS) | Interactive 360° panoramic viewer with VR support (Panolens) | JavaScript, jQuery |
+| [360 Image Viewer](https://github.com/Ryadlagdim/360-image-viewer-JS-JQUERY-HTML-CSS) | Interactive 360° panoramic viewer: drag, pinch zoom, upload your own photo — [live app](https://ryadlagdim.github.io/360-image-viewer-JS-JQUERY-HTML-CSS/) | JavaScript, jQuery |
 | [Quiz RBK](https://github.com/Ryadlagdim/Quiz-Rbk) | Interactive quiz application — [live app](https://quiz-rbk.vercel.app) | HTML/CSS/JS |
 | [ParaPharmacie](https://github.com/Ryadlagdim/Para_Pharmacie) | Parapharmacy website | Laravel / PHP |
 | [DB Data Transfer](https://github.com/Ryadlagdim/transfer-data-db-to-db-and-files) | Transfer data between databases and files | PHP, MySQL |
