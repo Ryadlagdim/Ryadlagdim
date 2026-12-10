@@ -1,4 +1,4 @@
-Hi, I'm Ryad Lagdim Soussi 👋
+Hi, I'm Ryad 👋
 
 **Full-Stack Web Developer · Morocco 🇲🇦**
 
