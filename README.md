@@ -4,7 +4,7 @@ Hi, I'm Ryad Lagdim Soussi 👋
 
 I build complete web applications, front-end to back-end: UI, APIs, business logic and databases. From admin management systems to data tools, I handle the whole stack. Currently deepening my Java / OOP skills.
 
-- 🖥️ **Front-end:** HTML, CSS, JavaScript, TypeScript
+- 🖥️ **Front-end:** HTML, CSS, JavaScript
 - ⚙️ **Back-end:** PHP, Laravel, Java
 - 🗄️ **Databases:** MySQL
 
